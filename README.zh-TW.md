@@ -6,6 +6,14 @@
 
 相容 **Antigravity**、**Claude Code**、**Codex** 與獨立命令列——**100% 獨立零外部儲存庫依賴**（僅需 Python 3.9+、`numpy` 與 `Pillow`，不需 `scipy`）。
 
+> **一句話快速開始（直接複製貼給你的 AI Agent，不需手動安裝）：**
+>
+> ```text
+> 幫我安裝 https://github.com/cloudcreate-ai/fusebead-pattern-forge 這個拼豆圖紙 skill，然後用它幫我生成一張 29×29 單板 Perler 5mm 可愛橘貓頭像拼豆圖紙，跑完 4-鄰接防斷質檢並匯出可直接匯入 fusebeads.io 的 .fusebeads.io.json 檔案。
+> ```
+>
+> *（給 AI Agent / 終端機參考：`npx skills add cloudcreate-ai/fusebead-pattern-forge`）*
+
 ---
 
 ## 為什麼直接叫 AI 畫「拼豆像素圖」總是翻車？
@@ -68,21 +76,22 @@
 
 ## 快速上手
 
-### 1. 安裝 Python 依賴（Python 3.9+）
-```bash
-python3 -m pip install -r requirements.txt
-# 僅依賴 numpy 與 Pillow，零 scipy、零外部儲存庫依賴
+### 1. 複製一句話貼給你的 AI Agent（推薦）
+```text
+幫我安裝 https://github.com/cloudcreate-ai/fusebead-pattern-forge 這個拼豆圖紙 skill，然後用它幫我生成一張 29×29 Perler 5mm 單板的戴草莓貝雷帽柴犬大頭拼豆圖，用深棕 P12 描邊、最多 9 色，跑完 4-鄰接物理連通性質檢並匯出可匯入 fusebeads.io 的 .fusebeads.io.json 檔案。
 ```
 
-### 2. 安裝為 Agent Skill
+### 2. Agent / 終端機參考指令
 - **通用 Skills CLI（Antigravity / Claude Code / Codex / Cursor）**：
   ```bash
   npx skills add cloudcreate-ai/fusebead-pattern-forge
   ```
+- **Python 依賴（Python 3.9+）**：
+  ```bash
+  python3 -m pip install -r requirements.txt
+  # 僅依賴 numpy 與 Pillow，零 scipy、零外部儲存庫依賴
+  ```
 - **手動安裝**：將 `skills/fusebead-pattern-forge/` 複製到專案的 `.agents/skills/` 或全域 `~/.agents/skills/` 目錄即可。
-
-### 3. 直接這樣跟 Agent 說
-> 「用 `fusebead-pattern-forge` 幫我做一張 29×29 Perler 5mm 單板的戴草莓貝雷帽柴犬大頭拼豆圖，用深棕 P12 描邊、最多 9 色，並跑完物理連通性質檢。」
 
 ---
 

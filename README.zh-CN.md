@@ -6,6 +6,14 @@
 
 兼容 **Antigravity**、**Claude Code**、**Codex** 与独立命令行——**100% 独立零外部仓依赖**（仅需 Python 3.9+、`numpy` 与 `Pillow`，无需 `scipy`）。
 
+> **一句话快速开始（直接复制发给你的 AI Agent，无需手动安装）：**
+>
+> ```text
+> 帮我安装 https://github.com/cloudcreate-ai/fusebead-pattern-forge 这个拼豆图纸 skill，然后用它帮我生成一张 29×29 单板 Perler 5mm 可爱橘猫头像拼豆图纸，跑完 4-邻接防断质检并导出可直接导入 fusebeads.io 的 .fusebeads.io.json 文件。
+> ```
+>
+> *（给 AI Agent / 终端参考：`npx skills add cloudcreate-ai/fusebead-pattern-forge`）*
+
 ---
 
 ## 为什么直接让 AI 画「拼豆像素图」总翻车？
@@ -68,21 +76,22 @@
 
 ## 快速上手
 
-### 1. 安装 Python 依赖（Python 3.9+）
-```bash
-python3 -m pip install -r requirements.txt
-# 仅依赖 numpy 和 Pillow，零 scipy、零外部仓库依赖
+### 1. 复制一句话发给你的 AI Agent（推荐）
+```text
+帮我安装 https://github.com/cloudcreate-ai/fusebead-pattern-forge 这个拼豆图纸 skill，然后用它帮我生成一张 29×29 Perler 5mm 单板的戴草莓贝雷帽柴犬大头拼豆图，用深棕 P12 描边、最多 9 色，跑完 4-邻接物理连通性质检并导出可导入 fusebeads.io 的 .fusebeads.io.json 文件。
 ```
 
-### 2. 安装为 Agent Skill
+### 2. Agent / 终端参考命令
 - **通用 Skills CLI（Antigravity / Claude Code / Codex / Cursor）**：
   ```bash
   npx skills add cloudcreate-ai/fusebead-pattern-forge
   ```
+- **Python 依赖（Python 3.9+）**：
+  ```bash
+  python3 -m pip install -r requirements.txt
+  # 仅依赖 numpy 和 Pillow，零 scipy、零外部仓库依赖
+  ```
 - **手动安装**：将 `skills/fusebead-pattern-forge/` 复制到项目的 `.agents/skills/` 或全局 `~/.agents/skills/` 目录即可。
-
-### 3. 对 Agent 直接这么说
-> 「用 `fusebead-pattern-forge` 帮我做一张 29×29 Perler 5mm 单板的戴草莓贝雷帽柴犬大头拼豆图，用深棕 P12 描边、最多 9 色，并跑完物理连通性质检。」
 
 ---
 

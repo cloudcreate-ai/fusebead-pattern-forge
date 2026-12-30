@@ -6,6 +6,14 @@ Languages: **English** | [简体中文](./README.zh-CN.md) | [繁體中文](./RE
 
 Built for **Antigravity**, **Claude Code**, **Codex**, and standalone Python CLI — **100% self-contained** (Python 3.9+, `numpy`, and `Pillow` only; all 4 brand palettes bundled offline).
 
+> **One-Prompt Quickstart (Just Paste to Your AI Agent):**
+>
+> ```text
+> Install the fuse bead pattern skill from https://github.com/cloudcreate-ai/fusebead-pattern-forge, then use it to design a 29×29 single-board Perler 5mm cute tabby cat headshot pattern, pass physical 4-connectivity QA, and export a .fusebeads.io.json file I can open on fusebeads.io.
+> ```
+>
+> *(For AI Agents & CLI users: `npx skills add cloudcreate-ai/fusebead-pattern-forge`)*
+
 ---
 
 ## Why Naive AI "Pixel Art" Fails for Fuse Beads
@@ -67,23 +75,24 @@ Download ready-to-open project: [`examples/strawberry-bear-head-perler.fusebeads
 
 ## Quickstart
 
-### Install Dependencies (Python 3.9+)
-```bash
-python3 -m pip install -r requirements.txt
-# Only numpy and Pillow are required (zero scipy, zero external repos)
+### 1. Paste One Prompt to Your AI Agent (Recommended)
+```text
+Install the fuse bead pattern skill from https://github.com/cloudcreate-ai/fusebead-pattern-forge, then use it to design a cute 29×29 Perler headshot of a shiba inu wearing a tiny strawberry beret, warm brown P12 outline, max 9 colors, pass 4-connectivity physical QA, and export a .fusebeads.io.json file for fusebeads.io.
 ```
 
-### Install as an Agent Skill
+### 2. Agent / CLI Reference (Manual & Scripted Installs)
 
 - **Universal Skills CLI (Antigravity / Claude Code / Codex / Cursor)**:
   ```bash
   npx skills add cloudcreate-ai/fusebead-pattern-forge
   ```
-- **Manual install (Antigravity / Workspace)**:
+- **Python Dependencies (Python 3.9+)**:
+  ```bash
+  python3 -m pip install -r requirements.txt
+  # Only numpy and Pillow are required (zero scipy, zero external repos)
+  ```
+- **Manual workspace install**:
   Copy `skills/fusebead-pattern-forge/` into `.agents/skills/fusebead-pattern-forge/` (project) or `~/.agents/skills/fusebead-pattern-forge/` (global).
-
-### Example Agent Prompt
-> *"Use `fusebead-pattern-forge` to design a cute 29×29 Perler headshot of a shiba inu wearing a tiny strawberry beret, warm brown P12 outline, max 9 colors, and check 4-connectivity QA."*
 
 ---
 

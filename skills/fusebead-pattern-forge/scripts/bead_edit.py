@@ -236,7 +236,7 @@ def cmd_apply(args: argparse.Namespace) -> int:
             tags_zh=[args.title_zh or slug, f"{w}x{h}"],
             brand=info["brand"],
             palette=palette,
-            created_at=dt.date.today().isoformat(),
+            created_at=dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         )
         site_path = out_dir / f"{slug}.pattern.json"
         site_path.write_text(json.dumps(site_json, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
