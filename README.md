@@ -1,6 +1,6 @@
 # FuseBead Pattern Forge
 
-Languages: **English** | [简体中文](./README.zh-CN.md)
+Languages: **English** | [简体中文](./README.zh-CN.md) | [繁體中文](./README.zh-TW.md)
 
 **An open-source Agent Skill & standalone Python toolkit that turns any idea or flat illustration into studio-grade, pegboard-ready, physically sturdy fuse bead patterns** for **Perler 5mm**, **Artkal S/C**, **Hama Midi**, and **MARD 2.6mm**.
 

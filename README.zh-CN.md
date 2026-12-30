@@ -1,6 +1,6 @@
 # FuseBead Pattern Forge（拼豆图纸工坊）
 
-语言：[English](./README.md) | **简体中文**
+语言：[English](./README.md) | **简体中文** | [繁體中文](./README.zh-TW.md)
 
 **开源 AI Agent Skill 与独立 Python 拼豆图纸生成工具箱**：将一句话创意或平涂插画，转化为**像素画师级、严卡真实豆板尺寸、物理结构防断落**的拼豆图纸，原生内置 **Perler 5mm**、**Artkal S/C**、**Hama Midi** 与 **MARD 2.6mm** 四大品牌真实色卡。
 
